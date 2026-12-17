@@ -1,0 +1,35 @@
+# diy-bgm 用户配置 —— 这是你唯一需要经常改的文件
+# 改完直接跑 ./diy-bgm/run.sh
+
+# 每批生成多少首
+count = 8
+
+# 时长池（秒），每首从中随机抽一个；范围必须在 10~600
+durations = [120, 150, 180, 210, 240]
+
+# 输出目录（相对仓库根目录）
+out_dir = "diy-bgm/out"
+
+# 音频格式：mp3（省空间，CLI 内置 128k）/ flac（无损）/ wav
+audio_format = "mp3"
+
+# 保留最近多少首，超出的旧文件移到 archive/ 而不是直接删（可恢复）
+keep_last = 40
+
+# 是否让 LM 参与扩写 caption（true=质量略好但吃内存，false=纯 DiT 更省、更快）
+thinking = false
+
+# 推理步数，turbo 模型 8 步就够；调大更慢
+inference_steps = 8
+
+# 模型：留空 = 自动选 acestep-v15-turbo（低配友好）；也可填 "acestep-v15-base" 等
+config_path = ""
+
+# 后端：留空 = 自动检测（Apple Silicon 用 mlx，NVIDIA 用 vllm）；也可填 "pt"
+backend = ""
+
+# 额外随机性：true = 每首不同 seed（推荐，避免重复）
+use_random_seed = true
+
+# prompt 池文件（相对 diy-bgm/ 目录），可填多个，脚本会全部读取后混合
+prompt_files = ["prompts/lofi.txt", "prompts/ambient.txt", "prompts/focus.txt"]

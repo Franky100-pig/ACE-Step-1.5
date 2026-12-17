@@ -1,0 +1,7 @@
+# lofi / 学习工作背景音 —— 一行一个，# 开头是注释会被忽略
+# 技巧：写清「乐器 + 情绪 + 场景感」，并加结构词 intro/verse/chorus/outro 让单曲有起伏
+lofi hip hop, warm dusty piano chords, soft vinyl crackle, mellow bass, rainy afternoon mood, intro verse chorus outro, instrumental
+chillhop, jazzy Rhodes piano, laid-back drums, tape hiss, cozy coffee shop, gentle build and mellow resolve, instrumental
+lo-fi study beats, muted guitar plucks, soft pad, light percussion, calm focused atmosphere, intro build chorus outro, instrumental
+downtempo trip-hop, deep warm bass, smoky piano, subtle static, late night, slow groove with a gentle bridge, instrumental
+acoustic lofi, fingerpicked nylon guitar, brushed drums, soft strings, sunset balcony, verse chorus verse outro, instrumental
